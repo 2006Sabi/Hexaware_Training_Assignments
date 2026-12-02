@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D94C08F-ACA0-5CF9-BFB1-FE8A9D288234}|CrmDeduplication.csproj|e:\\hexaware\\c# training\\day3\\crmdeduplication\\customerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D94C08F-ACA0-5CF9-BFB1-FE8A9D288234}|CrmDeduplication.csproj|solutionrelative:customerextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D94C08F-ACA0-5CF9-BFB1-FE8A9D288234}|CrmDeduplication.csproj|e:\\hexaware\\c# training\\day3\\crmdeduplication\\crmexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D94C08F-ACA0-5CF9-BFB1-FE8A9D288234}|CrmDeduplication.csproj|solutionrelative:crmexceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D94C08F-ACA0-5CF9-BFB1-FE8A9D288234}|CrmDeduplication.csproj|e:\\hexaware\\c# training\\day3\\crmdeduplication\\crmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D94C08F-ACA0-5CF9-BFB1-FE8A9D288234}|CrmDeduplication.csproj|solutionrelative:crmservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D94C08F-ACA0-5CF9-BFB1-FE8A9D288234}|CrmDeduplication.csproj|e:\\hexaware\\c# training\\day3\\crmdeduplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D94C08F-ACA0-5CF9-BFB1-FE8A9D288234}|CrmDeduplication.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D94C08F-ACA0-5CF9-BFB1-FE8A9D288234}|CrmDeduplication.csproj|e:\\hexaware\\c# training\\day3\\crmdeduplication\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D94C08F-ACA0-5CF9-BFB1-FE8A9D288234}|CrmDeduplication.csproj|solutionrelative:customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CrmService.cs",
+              "DocumentMoniker": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\CrmService.cs",
+              "RelativeDocumentMoniker": "CrmService.cs",
+              "ToolTip": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\CrmService.cs",
+              "RelativeToolTip": "CrmService.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAA3wG8AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T12:52:16.988Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CrmExceptions.cs",
+              "DocumentMoniker": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\CrmExceptions.cs",
+              "RelativeDocumentMoniker": "CrmExceptions.cs",
+              "ToolTip": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\CrmExceptions.cs",
+              "RelativeToolTip": "CrmExceptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T12:52:07.553Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerExtensions.cs",
+              "DocumentMoniker": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\CustomerExtensions.cs",
+              "RelativeDocumentMoniker": "CustomerExtensions.cs",
+              "ToolTip": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\CustomerExtensions.cs",
+              "RelativeToolTip": "CustomerExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T12:51:57.075Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\Customer.cs",
+              "RelativeDocumentMoniker": "Customer.cs",
+              "ToolTip": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\Customer.cs",
+              "RelativeToolTip": "Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T12:51:45.691Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\Hexaware\\C# Training\\Day3\\CrmDeduplication\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwAoAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T12:41:44.263Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

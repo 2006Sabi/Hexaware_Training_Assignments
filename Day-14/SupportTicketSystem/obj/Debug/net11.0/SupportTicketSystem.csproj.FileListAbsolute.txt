@@ -1,0 +1,16 @@
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\bin\Debug\net11.0\SupportTicketSystem.exe
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\bin\Debug\net11.0\SupportTicketSystem.deps.json
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\bin\Debug\net11.0\SupportTicketSystem.runtimeconfig.json
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\bin\Debug\net11.0\SupportTicketSystem.runtimeconfig.dev.json
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\bin\Debug\net11.0\SupportTicketSystem.dll
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\bin\Debug\net11.0\SupportTicketSystem.pdb
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\obj\Debug\net11.0\SupportTicketSystem.GeneratedMSBuildEditorConfig.editorconfig
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\obj\Debug\net11.0\SupportTicketSystem.AssemblyInfoInputs.cache
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\obj\Debug\net11.0\SupportTicketSystem.AssemblyInfo.cs
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\obj\Debug\net11.0\SupportTicketSystem.csproj.CoreCompileInputs.cache
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\obj\Debug\net11.0\SupportTicketSystem.dll
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\obj\Debug\net11.0\refint\SupportTicketSystem.dll
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\obj\Debug\net11.0\SupportTicketSystem.pdb
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\obj\Debug\net11.0\SupportTicketSystem.genruntimeconfig.cache
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\obj\Debug\net11.0\ref\SupportTicketSystem.dll
+E:\Hexaware\C# Training\Day4\SupportTicketSystem\obj\Debug\net11.0\SupportT.4262227D.Up2Date

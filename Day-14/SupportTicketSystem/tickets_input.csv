@@ -1,0 +1,8 @@
+TicketNumber,User,Priority,CreatedAt,Summary
+101,alice,High,2023-10-25T10:30:00,"Cannot connect to VPN, need help"
+102,bob,Low,2023-10-25T09:00:00,Mouse is broken
+103,alice,Critical,2023-10-25T08:15:00,"Cannot connect to VPN, need help"
+104,charlie,High,2023-10-25T10:30:00,Screen flickering
+105,dave,Critical,2023-10-25T11:00:00,Server is "on fire"
+106,bob,High,2023-10-25T09:05:00,Mouse is broken
+107,eve,Medium,2023-10-25T08:00:00,Password reset

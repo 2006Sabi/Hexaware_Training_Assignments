@@ -1,0 +1,16 @@
+E:\Hexaware\C# Training\Day2\policy.console\obj\Debug\net11.0\policy.console.GeneratedMSBuildEditorConfig.editorconfig
+E:\Hexaware\C# Training\Day2\policy.console\obj\Debug\net11.0\policy.console.AssemblyInfoInputs.cache
+E:\Hexaware\C# Training\Day2\policy.console\obj\Debug\net11.0\policy.console.AssemblyInfo.cs
+E:\Hexaware\C# Training\Day2\policy.console\obj\Debug\net11.0\policy.console.csproj.CoreCompileInputs.cache
+E:\Hexaware\C# Training\Day2\policy.console\bin\Debug\net11.0\policy.console.exe
+E:\Hexaware\C# Training\Day2\policy.console\bin\Debug\net11.0\policy.console.deps.json
+E:\Hexaware\C# Training\Day2\policy.console\bin\Debug\net11.0\policy.console.runtimeconfig.json
+E:\Hexaware\C# Training\Day2\policy.console\bin\Debug\net11.0\policy.console.runtimeconfig.dev.json
+E:\Hexaware\C# Training\Day2\policy.console\bin\Debug\net11.0\policy.console.dll
+E:\Hexaware\C# Training\Day2\policy.console\bin\Debug\net11.0\policy.console.pdb
+E:\Hexaware\C# Training\Day2\policy.console\obj\Debug\net11.0\policy.console.dll
+E:\Hexaware\C# Training\Day2\policy.console\obj\Debug\net11.0\refint\policy.console.dll
+E:\Hexaware\C# Training\Day2\policy.console\obj\Debug\net11.0\policy.console.pdb
+E:\Hexaware\C# Training\Day2\policy.console\obj\Debug\net11.0\policy.console.genruntimeconfig.cache
+E:\Hexaware\C# Training\Day2\policy.console\obj\Debug\net11.0\ref\policy.console.dll
+E:\Hexaware\C# Training\Day2\policy.console\obj\Debug\net11.0\policy.c.4AB1901E.Up2Date
